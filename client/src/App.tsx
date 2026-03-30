@@ -13,6 +13,7 @@ import Dashboard from "./pages/Dashboard"
 import FoodLog from "./pages/FoodLog"
 import ActivityLog from "./pages/ActivityLog"
 import { Profile } from "./pages/Profile"
+import { SpeedInsights } from "@vercel/speed-insights/react"
 
 export const App = () => {
   const { user, isUserFetched, onboardingCompleted } = useAppContext()
@@ -24,6 +25,7 @@ export const App = () => {
   return (
     <>
       <Toaster position="top-center" reverseOrder={false} />
+      <SpeedInsights />
       <Routes>
         {/* LOGIN ROUTE */}
         <Route
